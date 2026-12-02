@@ -18,6 +18,7 @@ numpy==2.4.4
 
 # Visualización
 matplotlib==3.10.8
+openpyxl==3.1.5
 
 # Minería de secuencias
 prefixspan==0.5.2
